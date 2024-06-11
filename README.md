@@ -16,7 +16,6 @@ implementation group: 'com.google.code.gson', name: 'gson', version: '2.9.0'
 
 ○ Add this generic HttpCommunicator class to your project:
 
-
 package com.weber.cs3230;
 
 import org.springframework.http.HttpMethod;
@@ -190,7 +189,7 @@ disable this check.
 *Important: don’t do any of this in your Heroku app. You want the Heroku app to only allow calls
 from Amazon to guarantee it is secure. These steps are only for your local dev environment.
 
-![p]()
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2020-07-40.png)
 
 ● In IntelliJ edit the run configuration of your AlexaServiceApplication and in the “VM
 Options” field paste this in:
