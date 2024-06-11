@@ -2,6 +2,8 @@
 
 # CS 3230 Assignment #6
 
+https://cs3230-student-4-5c0302076aeb.herokuapp.com/health
+
 Goal: make a RESTful call to submit metrics using generics and start making your Alexa skill
 
 Instructions:
