@@ -191,6 +191,8 @@ from Amazon to guarantee it is secure. These steps are only for your local dev e
 
 ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2020-07-40.png)
 
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework5/blob/main/screenshots/Screenshot%20from%202024-06-06%2019-47-28.png)
+
 ● In IntelliJ edit the run configuration of your AlexaServiceApplication and in the “VM
 Options” field paste this in:
 
