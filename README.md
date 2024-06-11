@@ -253,7 +253,7 @@ Change that to test the different possible intents.
 
 That’s it! It should work now and you can debug it also.
 
-![p]()
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2022-09-22.png)
 
 ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2021-55-57.png)
 
@@ -262,6 +262,10 @@ That’s it! It should work now and you can debug it also.
 ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2021-56-57.png)
 
 ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2021-57-17.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2022-12-04.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2022-12-38.png)
 
 ● Setup your Alexa skill! Nothing around this is due this week, but I recommend getting started.
 
