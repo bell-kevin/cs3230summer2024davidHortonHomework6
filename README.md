@@ -274,6 +274,20 @@ That’s it! It should work now and you can debug it also.
 ○ Go to https://developer.amazon.com/alexa/console/ask and if you don’t have an Amazon
 account go create one
 
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2022-29-20.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2022-30-58.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2022-34-32.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2022-36-17.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2022-36-27.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2022-36-44.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2022-37-05.png)
+
 ○ Click “Create Skill” -> give it a name -> Under #1 select the “Custom” model -> Under #2
 select “Provision your own” -> Click “Create skill” in the top right
 
