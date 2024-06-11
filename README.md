@@ -253,6 +253,16 @@ Change that to test the different possible intents.
 
 That’s it! It should work now and you can debug it also.
 
+![p]()
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2021-55-57.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2021-56-21.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2021-56-57.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-10%2021-57-17.png)
+
 ● Setup your Alexa skill! Nothing around this is due this week, but I recommend getting started.
 
 ○ Go to https://developer.amazon.com/alexa/console/ask and if you don’t have an Amazon
