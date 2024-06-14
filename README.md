@@ -365,8 +365,6 @@ questions! It should call through to your heroku app.
 
 ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-59-36.png)
 
-![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-59-59.png)
-
 ● Double check that the project compiles and everything works
 
 ● Stage your changes: git add .
@@ -378,6 +376,8 @@ questions! It should call through to your heroku app.
 ● Push your changes to heroku: git push heroku assignment6:main
 
 ● Run the generateAssignmentFile gradle task
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-59-59.png)
 
 ● Upload the submitToCanvas.asn file to Canvas
 
