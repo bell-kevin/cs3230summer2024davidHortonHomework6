@@ -4,6 +4,8 @@
 
 https://cs3230-student-4-5c0302076aeb.herokuapp.com/health
 
+https://developer.amazon.com/alexa/console/ask/test/amzn1.ask.skill.aa1eedab-79be-45f4-b9ca-5fd0e78ceacf/development/en_US/
+
 Goal: make a RESTful call to submit metrics using generics and start making your Alexa skill
 
 Instructions:
@@ -300,7 +302,11 @@ select “Provision your own” -> Click “Create skill” in the top right
 ○ Create each of your intents. The name should match the intentName from the enum in
 your code.
 
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-08-21.png)
+
 ■ Have a few utterances, so there’s not just one way of invoking each intent
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-08-49.png)
 
 ○ Go to Endpoint on the left and in Default Region paste in
 https://<thenameofyourapp>.herokuapp.com/alexa and choose “My development
@@ -320,6 +326,46 @@ endpoint is a sub-domain...”
 
 ○ Say to Alexa “open -” and then the invocation you came up with. Then ask your
 questions! It should call through to your heroku app.
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2020-28-41.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2020-39-51.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2020-41-10.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2020-42-29.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2020-42-47.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2020-45-44.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2020-46-19.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2020-46-38.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2020-46-59.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2020-47-24.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2020-57-29.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2020-58-11.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-01-05.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-36-41.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-37-28.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-56-03.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-56-29.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-56-47.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-59-36.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-59-59.png)
 
 ● Double check that the project compiles and everything works
 
