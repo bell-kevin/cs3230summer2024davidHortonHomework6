@@ -361,8 +361,6 @@ questions! It should call through to your heroku app.
 
 ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-56-29.png)
 
-![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-56-47.png)
-
 ● Double check that the project compiles and everything works
 
 ● Stage your changes: git add .
