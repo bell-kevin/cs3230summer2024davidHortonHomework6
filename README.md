@@ -379,6 +379,8 @@ questions! It should call through to your heroku app.
 
 ![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-59-59.png)
 
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework6/blob/main/screenshots/Screenshot%20from%202024-06-13%2021-59-36.png)
+
 ● Upload the submitToCanvas.asn file to Canvas
 
 Here’s the rubric for how the 30 total points are divvied up:
